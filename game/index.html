@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tumbleworks — Physics Sandbox</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: #1d2b36;
+    color: #f2f2f2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 10px;
+  }
+  header { text-align: center; margin-bottom: 8px; }
+  header h1 { font-size: 26px; letter-spacing: 1px; }
+  header h1 span { color: #f2b134; }
+  header p { font-size: 13px; color: #b8c7d1; margin-top: 2px; }
+  #hud {
+    background: #0f1a21;
+    border: 1px solid #2c4252;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    white-space: nowrap;
+  }
+  #game {
+    background: #aee2ff;
+    border-radius: 10px;
+    border: 3px solid #0f1a21;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+    cursor: crosshair;
+    max-width: 96vw;
+    height: auto;
+  }
+  #toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    justify-content: center;
+    margin-top: 10px;
+    max-width: 980px;
+  }
+  .tool {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #2c4252;
+    color: #f2f2f2;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .tool:hover { background: #3a5568; }
+  .tool.active { border-color: #f2b134; background: #3a5568; }
+  .swatch { width: 14px; height: 14px; border-radius: 3px; display: inline-block; }
+  #actions { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; justify-content: center; }
+  .action {
+    background: #f2b134;
+    color: #1d2b36;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 16px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .action:hover { background: #ffc94d; }
+  footer { margin-top: 10px; font-size: 12px; color: #8fa5b3; text-align: center; max-width: 700px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>TUMBLE<span>WORKS</span></h1>
+  <p>Build it. Knock it down. Build it taller. A physics sandbox.</p>
+</header>
+<div id="hud">Parts: 0 • Built: 0 • Tallest: 0.0 m • Collapses: 0 • Score: 0</div>
+<canvas id="game" width="960" height="600"></canvas>
+<div id="toolbar"></div>
+<div id="actions"></div>
+<footer>
+  Click a tool, then click the scene to spawn it. Drag tool moves parts.
+  Double-click TNT to detonate. Wrecking Ball swings from its chain.
+  Build above the green goal line for the best score.
+</footer>
+<script type="module" src="./src/game.js"></script>
+</body>
+</html>
