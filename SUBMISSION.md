@@ -19,4 +19,7 @@
 
 ## Claim
 
-Claim code: (added after submit — see the submit output)
+- **Submission ID:** 01a22a1f-5bb1-73e1-aaba-563d75c76996
+- **Stage:** checked (passed its checks; judged in the final round at the deadline, 30 Nov 10:00 WIB)
+- **Claim code:** AF-4H4KH-MG9HK-GNMHM-WYBNT
+- **Result due:** 15 Dec 2026
